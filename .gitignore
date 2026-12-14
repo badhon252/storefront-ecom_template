@@ -41,4 +41,8 @@ next-env.d.ts
 
 .idea/
 .pnpm-store
-config.bat
+
+# env files (secrets) - restored after malware removed the rule
+.env
+.env.*
+!.env.example
